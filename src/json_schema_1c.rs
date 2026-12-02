@@ -367,6 +367,7 @@ impl JsonSchema1C {
 
     fn clear_main_schema(&mut self, _ret_val: &mut Variant) -> AddinResult {
         self.schema = None;
+        self.compiled_schema = None;
         Ok(())
     }
 
