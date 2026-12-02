@@ -1,15 +1,18 @@
 [package]
 name = "jsonschema_1c"
-version = "0.5.0"
+version = "0.6.0"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[workspace]
+members = ["xtask"]
+
 [lib]
 crate-type = ["cdylib"]
 
 [dependencies]
-addin1c = "0.7.0"
-jsonschema = { version = "0.40.0", features = ["arbitrary-precision"] }
+addin1c = {git = "https://github.com/Toveal/addin1c", features = ["ignore-case"]}
+jsonschema = { version = "0.64.1", default-features = false, features = ["arbitrary-precision", "idna"] }
 serde_json = "1.0"
 
 [profile.release]

@@ -1,3 +1,7 @@
+# Отключение обёртки rustc хоста внутри контейнера (значение задаёт xtask)
+[build.env]
+passthrough = ["CARGO_BUILD_RUSTC_WRAPPER"]
+
 [target.i686-unknown-linux-gnu]
 image = "rust:latest"
 pre-build = [
