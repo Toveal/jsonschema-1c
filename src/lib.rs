@@ -1,10 +1,9 @@
 #![warn(clippy::pedantic)]
 
-mod errors;
 mod formats;
 mod json_schema_1c;
 mod retrieve_handler;
-mod tools;
+mod variant_ext;
 
 use addin1c::{create_component, destroy_component, name, AttachType};
 use std::ffi::{c_int, c_void};
