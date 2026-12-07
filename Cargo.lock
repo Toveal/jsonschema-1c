@@ -457,7 +457,7 @@ dependencies = [
 
 [[package]]
 name = "jsonschema_1c"
-version = "0.6.0"
+version = "0.6.1"
 dependencies = [
  "addin1c",
  "jsonschema",
